@@ -1,0 +1,10 @@
+{
+  "name": "autoposting",
+  "version": "1.0.0",
+  "description": "Schedule, generate and publish social posts to X, LinkedIn, Instagram, Threads and YouTube from any MCP client.",
+  "author": "Autoposting",
+  "homepage": "https://autoposting.ai",
+  "repository": "https://github.com/Autoposting-ai/autoposting-mcp",
+  "license": "MIT",
+  "agentPluginsVersion": "1.0.0"
+}
