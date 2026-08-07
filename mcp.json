@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autoposting": {
+      "type": "http",
+      "url": "https://app.autoposting.ai/mcp"
+    }
+  }
+}
