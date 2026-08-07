@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.autoposting/autoposting",
+  "title": "Autoposting",
+  "description": "Schedule, generate and publish social posts to X, LinkedIn, Instagram, Threads and YouTube",
+  "version": "1.0.0",
+  "websiteUrl": "https://docs.autoposting.ai/mcp/overview",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.autoposting.ai/mcp"
+    }
+  ]
+}
