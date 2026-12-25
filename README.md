@@ -1,5 +1,7 @@
 # Autoposting MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-autoposting-ai-autoposting-mcp-523f0d71/badge.svg)](https://www.tensorblock.co/mcp/servers/github-autoposting-ai-autoposting-mcp-523f0d71)
+
 Remote [Model Context Protocol](https://modelcontextprotocol.io) server for [Autoposting](https://autoposting.ai) — schedule, generate and publish social posts to X, LinkedIn, Instagram, Threads and YouTube from any MCP client.
 
 This repository is the public home of the server's manifest and documentation. The server itself is **hosted** — there is nothing to install or run locally.
